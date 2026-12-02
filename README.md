@@ -6,7 +6,7 @@ I study Nanotechnology Engineering at the University of Waterloo. I like buildin
 
 | | |
 |---|---|
-| [Clinical trial finder](https://github.com/jackaI1/clinical-trial-finder) | Every clinical trial recruiting in Canada, checked against your answers in plain English. [Try it](https://jacklai.ca/projects/trial-finder/) |
+| [Clinical trial finder](https://github.com/jackaI1/trial-criteria-checker) | Every clinical trial recruiting in Canada, checked against your answers in plain English. [Try it](https://jacklai.ca/projects/trial-finder/) |
 | [LifeOS](https://github.com/jackaI1/lifeos-open) | My personal assistant for school days: schedule, coursework, budget, runs, and lecture notes synced to the recording. [Try the demo](https://lifeos.jacklai.ca) |
 | [Structural review](https://github.com/jackaI1/structural-review-prototype) | Reads a house's framing drawings and checks every member under load, with an engineer approving each step. Co-op project. |
 | [Seal placement](https://github.com/jackaI1/computer-vision-layout-stamping-system) | Finds the clearest spot on every drawing sheet for the engineer's seal. Co-op project. |
